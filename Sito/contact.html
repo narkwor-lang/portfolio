@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init("U1d76DV83A_UvtDVf");
+   })();
+</script>
+</head>
+<body>
+
+<header>
+    <h1>Isabella Tetteh</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+    <label>Name</label>
+    <input type="text" id="name">
+    <small class="error" id="name-error"></small>
+
+    <label>Email</label>
+    <input type="email" id="email">
+    <small class="error" id="email-error"></small>
+
+    <label>Message</label>
+    <textarea id="message"></textarea>
+    <small class="error" id="message-error"></small>
+
+    <button type="submit">Send Message</button>
+</form>
+<p id="formSuccess"></p>
+</section>
+
+<footer>
+    <p>© 2026 Isabella Tetteh</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="js/contact.js"></script>
+
+</body>
+</html>
